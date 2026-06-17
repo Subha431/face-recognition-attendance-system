@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+group33.csv
+
+venv/
+
+.env
